@@ -1,0 +1,24 @@
+/*
+ * LCD_Private.h
+ *		Project: Obstacle_Avoiding_Car
+ *  Created on: Dec 15, 2023
+ *      Author: Ramez Emad 
+ */
+
+#ifndef HAL_LCD_LCD_PRIVATE_H_
+#define HAL_LCD_LCD_PRIVATE_H_
+
+
+#define FIRST_ROW_START	0x00
+#define SECOND_ROW_START	0x40
+#define LCD_DDRAM_ADDRESS 0x80
+
+#define FUNCTION_SET CONC_BIT(0,0,1,LCD_DL,LCD_NO_OF_LINES,LCD_CHAR_FONT,0,0)
+
+#define DISPLAY_ON_OFF_CONTROL CONC_BIT(0,0,0,0,1,LCD_DISPLAY_ON,LCD_CURSOR_DISPLAY, LCD_CURSOR_BLINK)
+
+#define DISPLAY_CLEAR 0b0000001
+
+#define ENTRY_MODE_SET CONC_BIT(0,0,0,0,0,1,LCD_Data_Direction,LCD_DATA_SHIFT)
+
+#endif /* HAL_LCD_LCD_PRIVATE_H_ */

@@ -1,0 +1,72 @@
+/*
+ * LCD_Custom_Char_Data.h
+ *		Project: Embedded_GProject
+ *  Created on: Dec 18, 2023
+ *      Author: Ramez Emad 
+ */
+
+#ifndef HAL_LCD_LCD_CUSTOM_CHAR_DATA_H_
+#define HAL_LCD_LCD_CUSTOM_CHAR_DATA_H_
+
+
+#include "../../Services/Std_Types.h"
+
+
+u8 Timer_Symbol[] = {
+	 0x1F,
+	  0x11,
+	  0x0A,
+	  0x04,
+	  0x0A,
+	  0x11,
+	  0x1F,
+	  0x00
+};
+
+
+u8 Smile_Symbol[] = {
+	  0x00,
+	  0x00,
+	  0x0A,
+	  0x00,
+	  0x1F,
+	  0x11,
+	  0x0E,
+	  0x00
+};
+
+u8 Custom_A[] = {
+	  0x00,
+	  0x00,
+	  0x0E,
+	  0x11,
+	  0x11,
+	  0x1F,
+	  0x11,
+	  0x00
+};
+
+u8 Custom_M[] = {
+      0x00,
+	  0x00,
+	  0x11,
+	  0x1B,
+	  0x15,
+	  0x15,
+	  0x11,
+	  0x00
+};
+
+u8 Custom_P[]={
+	  0x00,
+	  0x00,
+	  0x1E,
+	  0x12,
+	  0x1E,
+	  0x10,
+	  0x10,
+	  0x00
+};
+
+
+#endif /* HAL_LCD_LCD_CUSTOM_CHAR_DATA_H_ */

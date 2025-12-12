@@ -1,0 +1,31 @@
+/*
+ * EXTI_Interface.h
+ *		Project: Obstacle_Avoiding_Car
+ *  Created on: Dec 16, 2023
+ *      Author: Ramez Emad 
+ */
+
+#ifndef MCAL_EXTI_EXTI_INTERFACE_H_
+#define MCAL_EXTI_EXTI_INTERFACE_H_
+
+
+typedef enum{
+	EXTI0=0,
+	EXTI1,
+	EXTI2
+}EXTI_ID;
+
+typedef enum{
+	LOW_LEVEL=0,
+	ON_CHANGE,
+	FALLING_EDGE,
+	RISING_EDGE
+}EXTI_SENSE_MODE;
+
+void MEXTI_voidConfig (EXTI_ID A_EXTI_ID, EXTI_SENSE_MODE A_EXTI_SENSE_MODE);
+void MEXTI_voidEnable(EXTI_ID A_EXTI_ID);
+void MEXTI_voidDisable(EXTI_ID A_EXTI_ID);
+void MEXTI_voidClearFlag (EXTI_ID A_EXTI_ID);
+void MEXTI_voidSetCallBack (EXTI_ID A_EXTI_ID, void(*ptrToFunc)(void));
+
+#endif /* MCAL_EXTI_EXTI_INTERFACE_H_ */
